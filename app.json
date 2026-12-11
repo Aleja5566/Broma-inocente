@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Broma Inocentes",
+    "slug": "broma-inocentes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "android": {
+      "package": "com.alejandro.bromainocentes",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "PON_AQUI_TU_PROJECT_ID"
+      }
+    }
+  }
+}
